@@ -1,0 +1,6 @@
+{
+  "name": "FormFrame",
+  "description": "Private, client-side body shape calculator and personalized outfit guide for women and men. Zero photo uploads, instant proportion ratios, and downloadable wardrobe cheat sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
